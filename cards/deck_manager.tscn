@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://uwevyo3uaym7"]
+
+[ext_resource type="Script" uid="uid://6gtg4eeat21k" path="res://cards/deck_manager.gd" id="1_m20t5"]
+
+[node name="Node2D" type="Node2D" unique_id=959366077]
+script = ExtResource("1_m20t5")
