@@ -1,0 +1,18 @@
+{
+  "folders": [
+    {
+      "name": "Deck of All Cats",
+      "path": ".."
+    }
+  ],
+
+  "settings": {
+    // "files.associations": {},
+    // "editor.defaultFormatter": "esbenp.prettier-vscode",
+    // "prettier.requireConfig": true,
+    // "prettier.configPath": "./.prettierrc",
+    // "editor.formatOnSave": true,
+    "comma": "trailing",
+    "🐬": "❔"
+  }
+}

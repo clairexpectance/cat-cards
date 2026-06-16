@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://e5bf7fvedsrl"]
+
+[ext_resource type="Texture2D" uid="uid://ce08fugg8o02g" path="res://assets/png-cards/back3.png" id="1_ivai2"]
+
+[node name="Card" type="Node2D" unique_id=1684097218]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1873040666]
+texture = ExtResource("1_ivai2")
+
+[node name="Overlay" type="Node2D" parent="." unique_id=1346307537]
+
+[node name="IconDisplay" type="Node2D" parent="Overlay" unique_id=1569192408]
+
+[node name="Sprite2D" type="Sprite2D" parent="Overlay/IconDisplay" unique_id=2012531560]
+
+[node name="Label" type="Label" parent="Overlay/IconDisplay" unique_id=1432560786]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "TEXT"

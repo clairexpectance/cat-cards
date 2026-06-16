@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c1ktgc7tow8t1"]
+
+[ext_resource type="Script" uid="uid://kmakw564hltu" path="res://games/ludix/ludix_card.gd" id="1_y257j"]
+
+[node name="LudixCard" type="PanelContainer" unique_id=1500077504]
+custom_minimum_size = Vector2(120, 174)
+script = ExtResource("1_y257j")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1

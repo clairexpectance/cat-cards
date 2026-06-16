@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b4ny4oidd8ioe"]
+
+[ext_resource type="Script" uid="uid://8s6emvtrawnv" path="res://games/main.gd" id="1_oa506"]
+
+[node name="Main" type="Node2D" unique_id=747096363]
+script = ExtResource("1_oa506")
+
+[node name="HandContainer" type="HBoxContainer" parent="." unique_id=1890573555]
